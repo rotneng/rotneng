@@ -4,7 +4,7 @@
 I'm Murotnen Goyit
 
 ---
-[![](https://komarev.com/ghpvc/?username=rotneng&icon=0&color=0)](https://visitcount.itsvg.in)
+[![](https://komarev.com/ghpvc/?username=rotneng)](https://visitcount.itsvg.in)
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_rotnen) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rotnen) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/rotnen_10) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rotneng@gmail.com ) 
